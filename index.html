@@ -1,1 +1,119 @@
-<h1>Olá Mundo</h1>
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio — Desenvolvedor Java & Spring</title>
+    <meta name="description" content="Portfólio de desenvolvedor backend Java/Spring explorando Angular no frontend." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="#top" class="brand mono"><span class="accent">$</span> <span data-me="handle"></span></a>
+            <nav class="nav-links">
+                <a href="#sobre">Sobre</a>
+                <a href="#stack">Stack</a>
+                <!-- <a href="#projetos">Projetos</a> -->
+                <a href="#contato">Contato</a>
+            </nav>
+            <a class="badge" data-me-href="email">
+                Disponível para projetos <span class="dot"></span>
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="top" class="hero">
+            <div class="grid-bg" aria-hidden="true"></div>
+            <p class="eyebrow mono">
+                <span class="accent">●</span> <span data-me="location"></span> · disponível remoto
+            </p>
+            <h1 class="hero-title">
+                <span data-me="name"></span>.<br />
+                <span class="muted">Construindo no</span>
+                <span class="glow">Backend</span><span class="muted">,</span><br />
+                <span class="muted">Desbravando o</span> Frontend.
+            </h1>
+            <p class="hero-text" data-me="tagline"></p>
+            <div class="cta-row">
+                <a href="#projetos" class="btn btn-primary">Ver projetos <span aria-hidden="true">↗</span></a>
+                <a data-me-href="github" target="_blank" rel="noreferrer" class="btn btn-ghost">GitHub</a>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <div class="section-label">
+                <span class="mono accent">01</span>
+                <h2>SOBRE</h2>
+                <span class="rule"></span>
+            </div>
+            <div class="about-grid">
+                <p class="about-text">
+                    Trabalho principalmente com <strong>Java</strong> e o ecossistema
+                    <strong>Spring</strong>, construindo e menantendo APIs .
+                    No full stack, uso <strong>Thymeleaf</strong> para entregar telas integradas ao
+                    backend com java — e agora estou trilhando no <strong>Angular</strong>.
+                    <br>
+                    <br>
+                    Sempre fui um grande entusiasta de tecnologia, até o dia que resolvi iniciar essa jornada.
+                </p>
+                <dl class="about-rows"></dl>
+            </div>
+        </section>
+
+        <section id="stack" class="section">
+            <div class="section-label">
+                <span class="mono accent">02</span>
+                <h2>STACK</h2>
+                <span class="rule"></span>
+            </div>
+            <div class="stack-grid" id="stack-grid"></div>
+        </section>
+
+        <section id="projetos" class="section">
+            <div class="section-label">
+                <span class="mono accent">03</span>
+                <h2>PROJETOS SELECIONADOS</h2>
+                <span class="rule"></span>
+            </div>
+            <ul class="projects" id="projects"></ul>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="section-label">
+                <span class="mono accent">04</span>
+                <h2>CONTATO</h2>
+                <span class="rule"></span>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <h3 class="contact-title">Vamos construir algo bem feito?</h3>
+                    <p class="muted contact-sub">
+                        Aberto a oportunidades em Java/Spring, projetos full stack e colaborações onde
+                        possa crescer no frontend.
+                    </p>
+                </div>
+                <div class="contact-list" id="contact-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner mono">
+            <p>© <span id="year"></span> <span data-me="name"></span>. Construído com ☕ e Spring no coração.</p>
+            <p>hospedado no GitHub Pages</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
